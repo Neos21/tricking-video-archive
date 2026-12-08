@@ -1,0 +1,26 @@
+{
+  "name": "tricking-video-archive",
+  "description": "Tricking Video Archive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+  },
+  "author": "Neo <neos21@gmail.com> (https://neos21.net/)",
+  "license": "MIT",
+  "homepage": "https://github.com/Neos21/tricking-video-archive#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Neos21/tricking-video-archive.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Neos21/tricking-video-archive/issues"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/Neos21"
+  },
+  "dependencies": {
+  },
+  "devDependencies": {
+  }
+}
