@@ -102,6 +102,11 @@ npm run dev
 
 開発時は http://localhost:5173/tricking-video-archive/ を開く。
 現時点では開発時も `public/db.json` を読み取る。編集 API は未実装。
+開発時のみ画面下部に API 疎通確認ボタンを表示し、`/api/example` に JSON を POST する。
+レスポンスは `{ "message": "開発用 API と疎通できました", "received": <送信した JSON> }` として画面に表示する。
+フロントエンドの雛形は `src/dev-example.tsx`、Vite 開発サーバ専用の API は `dev/api.ts` に配置する。
+コンポーネントは `import.meta.env.DEV` 条件内で動的に読み込み、API は Vite プラグインの `configureServer` で登録する。
+これらは公開ビルドには含まれず、`npm run preview` でも API は動作しない。
 動画情報は `public/db.json` の `videos` 配列に追加する。初期状態は空配列。
 検索は作品名・初版公開時期・楽曲名・備考を対象とし、空白で区切ったキーワードのすべてに一致する作品を表示する。
 初版公開時期は自由記述のため、並べ替えは日付への変換を行わず文字列表記順（数値を考慮）とし、未登録の作品は末尾に表示する。
