@@ -1,8 +1,10 @@
-import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
+import react from '@vitejs/plugin-react';
+import { defineConfig } from 'vite';
+
 import devApi from './dev/api.ts';
 
+/** Vite 設定 */
 export default defineConfig({
   // `index.html` を `src/` 配下に置くために `root` と `publicDir` を調整する
   root: 'src',
