@@ -91,6 +91,38 @@
 本プロジェクトでは、動画情報そのものの保存・蓄積を最も重要な目的とする。アプリケーションの実装や使用するライブラリが将来的に変更された場合でも、JSON データベース単体で情報を参照・再利用できるようにする。特定のデータベース製品、外部 API、ホスティングサービスなどへの依存は可能な限り少なくする。
 
 
+## 開発・ビルド
+
+Node.js 22.12 以降（または 24 以降）と npm を使用する。
+
+```sh
+npm ci
+npm run dev
+```
+
+開発時は http://localhost:5173/tricking-video-archive/ を開く。
+現時点では開発時も `public/db.json` を読み取る。編集 API は未実装。
+動画情報は `public/db.json` の `videos` 配列に追加する。初期状態は空配列。
+検索は作品名・初版公開時期・楽曲名・備考を対象とし、空白で区切ったキーワードのすべてに一致する作品を表示する。
+初版公開時期は自由記述のため、並べ替えは日付への変換を行わず文字列表記順（数値を考慮）とし、未登録の作品は末尾に表示する。
+
+```sh
+npm run typecheck
+npm run build
+npm run preview
+```
+
+ビルド結果は `dist/` に出力する。プレビューは http://localhost:4173/tricking-video-archive/ で確認する。
+HTML のエントリーポイントは `src/index.html` とし、ビルド後は `dist/index.html`・`dist/scripts.js`・`dist/styles.css` を出力する。
+GitHub Pages には `dist/` の内容を公開する（リポジトリのソースをそのまま公開する構成ではない）。
+
+- Vite の `base` は `/tricking-video-archive/` に設定している
+- JSON は `public/db.json` から `dist/db.json` にコピーされ、公開先では https://neos21.github.io/tricking-video-archive/db.json になる
+- Fetch API の取得先と画面内の JSON リンクは `import.meta.env.BASE_URL` を基準に組み立てる
+- 画面は単一 URL で動作し、History API によるルーティングやサーバ側のフォールバック設定を必要としない
+- 公開資材に編集用 UI やサーバ API は含まれない
+
+
 ## Links
 
 - [Neo's World](https://neos21.net/)
