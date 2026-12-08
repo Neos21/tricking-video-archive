@@ -1,0 +1,43 @@
+name: Deploy To GitHub Pages
+
+on:
+  push:
+    branches:
+      - master
+  # 手動
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    # `actions/deploy-pages` のために必要な指定
+    environment:
+      name: github-pages
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Install Dependencies
+        run: npm install
+      - name: Build
+        run : npm run build
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v6
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./dist
+      - name: Deploy To GitHub Pages
+        uses: actions/deploy-pages@v5

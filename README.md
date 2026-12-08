@@ -96,7 +96,7 @@
 Node.js 22.12 以降（または 24 以降）と npm を使用する。
 
 ```sh
-npm ci
+npm install
 npm run dev
 ```
 
@@ -107,7 +107,6 @@ npm run dev
 初版公開時期は自由記述のため、並べ替えは日付への変換を行わず文字列表記順（数値を考慮）とし、未登録の作品は末尾に表示する。
 
 ```sh
-npm run typecheck
 npm run build
 npm run preview
 ```
@@ -115,6 +114,8 @@ npm run preview
 ビルド結果は `dist/` に出力する。プレビューは http://localhost:4173/tricking-video-archive/ で確認する。
 HTML のエントリーポイントは `src/index.html` とし、ビルド後は `dist/index.html`・`dist/scripts.js`・`dist/styles.css` を出力する。
 GitHub Pages には `dist/` の内容を公開する（リポジトリのソースをそのまま公開する構成ではない）。
+リポジトリの Settings → Pages → Build and deployment → Source を `GitHub Actions` に設定する。
+`.github/workflows/deploy-to-github-pages.yaml` により、`master` ブランチへの Push または Actions 画面からの手動実行でビルド・公開する。
 
 - Vite の `base` は `/tricking-video-archive/` に設定している
 - JSON は `public/db.json` から `dist/db.json` にコピーされ、公開先では https://neos21.github.io/tricking-video-archive/db.json になる
