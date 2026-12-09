@@ -1,22 +1,21 @@
-import { lazy, Suspense, useEffect, useState, type ReactElement } from 'react';
+import { useEffect, useState, type ReactElement } from 'react';
 
 import { VideoTable } from './components/video-table';
+import { isEmpty } from './helpers/is-empty';
 import { sortVideos } from './helpers/sort-videos';
 
 import type { Database, Video } from './types/database';
 
-/** 開発時のみ登録 UI を読み込む : 公開ビルドには含めない */
-const CreateVideo = import.meta.env.DEV ? lazy(() => import('./dev/components/create-video').then(module => ({ default: module.CreateVideo }))) : null;
-
-/** JSON DB を取得し、動画アーカイブと開発用の登録操作を表示する */
+/** エントリポイント : JSON DB を取得する */
 export const App = (): ReactElement => {
-  const [videos      , setVideos      ] = useState<Array<Video>>([]);
-  const [isLoading   , setIsLoading   ] = useState<boolean>(true);
-  const [errorMessage, setErrorMessage] = useState<string>('');
-  const [attempt     , setAttempt     ] = useState<number>(0);
+  const [isLoading   , setIsLoading   ] = useState<boolean>(true);     // JSON ファイルを読み込み中か否か
+  const [videos      , setVideos      ] = useState<Array<Video>>([]);  // 動画一覧
+  const [errorMessage, setErrorMessage] = useState<string>('');        // エラーメッセージ
+  const [attempt     , setAttempt     ] = useState<number>(0);         // リトライ回数
   
-  /** 動画データを取得する */
+  /** JSON ファイルを取得する */
   useEffect(() => {
+    /** リトライ時の処理が重複しないように調整する */
     let isActive = true;
     (async (): Promise<void> => {
       try {
@@ -39,7 +38,7 @@ export const App = (): ReactElement => {
     };
   }, [attempt]);
   
-  /** エラーを解除して動画データの再取得を要求する */
+  /** JSON ファイルを再取得する */
   const onReload = (): void => {
     setIsLoading(true);
     setErrorMessage('');
@@ -47,23 +46,30 @@ export const App = (): ReactElement => {
   };
   
   return (
-    <div>
-      <header>
-        <h1>Tricking Video Archive</h1>
-        <p>2000年代を中心とした動画の記録。公開時期、現存する動画へのリンク、使用楽曲、そして当時の記憶を保存するアーカイブです。</p>
+    <div className="p-3">
+      <header className="mb-4">
+        <h1 className="mb-1 text-2xl font-bold">Tricking Video Archive</h1>
+        <p className="text-sm text-base-content/90">2000年代を中心とした Tricking・Parkour・Free-Running の動画情報を収集・整理するアーカイブサイトです。</p>
       </header>
       
-      <main>
-        {CreateVideo != null && (
-          <Suspense fallback={null}>
-            <CreateVideo onCreated={onReload} />
-          </Suspense>
+      <main className="mb-4">
+        {isLoading ? (
+          <div className="text-center">
+            <span className="loading loading-spinner text-warning" />
+          </div>
+        ) : !isEmpty(errorMessage) ? (
+          <div className="alert alert-vertical alert-soft alert-error">
+            <p className="font-bold">データを読み込めませんでした。</p>
+            <p>{errorMessage}</p>
+          </div>
+        ) : (
+          <VideoTable videos={videos} onSaved={onReload} />
         )}
-        
-        <VideoTable isLoading={isLoading} videos={videos} errorMessage={errorMessage} />
       </main>
       
-      <footer><a className="link" href="https://neos21.net/">Neo's World</a></footer>
+      <footer className="my-8 border-t border-slate-300 pt-6 text-sm">
+        <a href="https://neos21.net/" className="link link-info link-hover">Neo's World</a> <span className="text-base-content/20">|</span> <a href="https://github.com/Neos21/tricking-video-archive" className="link link-info link-hover">GitHub</a>
+      </footer>
     </div>
   );
 };

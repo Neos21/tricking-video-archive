@@ -2,7 +2,7 @@ import { HttpError } from './http-error.ts';
 
 import type { IncomingMessage } from 'node:http';
 
-/** リクエスト本文を JSON として読み取る : 不正な JSON は HTTP 400 とする */
+/** リクエスト本文を JSON として読み取る : 不正な JSON は 400 Bad Request とする */
 export const readJson = async (request: IncomingMessage): Promise<unknown> => {
   request.setEncoding('utf8');
   let body = '';

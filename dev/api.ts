@@ -13,6 +13,7 @@ export const devApi = (): Plugin => ({
   apply: 'serve',
   configureServer(viteDevServer): void {
     const videosService = new VideosService(resolve(viteDevServer.config.publicDir, 'db.json'));
+    
     viteDevServer.middlewares.use(async (request, response, next) => {
       const pathname = request.url?.split('?')[0] ?? '';
       if(pathname !== '/api' && !pathname.startsWith('/api/')) {

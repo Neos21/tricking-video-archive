@@ -1,4 +1,4 @@
-/** HTTP ステータスとクライアント向けのエラーメッセージを保持する */
+/** HTTP ステータスコードとクライアント向けのエラーメッセージを保持する */
 export class HttpError extends Error {
   /** クライアントへ返す HTTP ステータスコード */
   public readonly status: number;

@@ -5,7 +5,7 @@ import { HttpError } from '../helpers/http-error.ts';
 import type { VideoInput } from '../../src/dev/types/video-input.ts';
 import type { Database, Video } from '../../src/types/database.ts';
 
-/** 同じ DB を操作するルートで、このクラスのインスタンスを共有する */
+/** JSON DB ファイルを書き込み操作する */
 export class VideosService {
   /** 読み取りから保存までの更新処理を順番に実行するためのキュー */
   private pendingUpdate: Promise<unknown> = Promise.resolve();
@@ -13,12 +13,11 @@ export class VideosService {
   /** 操作対象の JSON DB ファイルのパス */
   private readonly filePath: string;
   
-  /** 操作対象の JSON DB ファイルを指定する */
-  public constructor(filePath: string) {
+  constructor(filePath: string) {
     this.filePath = filePath;
   }
   
-  /** 現在の最大 ID に 1 を加えて動画を追加する */
+  /** 動画を新規登録する */
   public create(videoInput: VideoInput): Promise<Video> {
     return this.update(database => {
       const id = database.videos.reduce((maximumId, video) => Math.max(maximumId, video.id), 0) + 1;
@@ -30,7 +29,7 @@ export class VideosService {
     });
   }
   
-  /** 指定 ID の動画を入力データで置き換える */
+  /** 指定 ID の動画情報を入力データで置き換える */
   public replace(id: number, videoInput: VideoInput): Promise<Video> {
     return this.update(database => {
       const videoIndex = database.videos.findIndex(video => video.id === id);
@@ -42,7 +41,7 @@ export class VideosService {
     });
   }
   
-  /** 指定 ID の動画を削除する */
+  /** 指定 ID の動画情報を削除する */
   public delete(id: number): Promise<void> {
     return this.update(database => {
       const videoIndex = database.videos.findIndex(video => video.id === id);
@@ -52,7 +51,7 @@ export class VideosService {
     });
   }
   
-  /** DB の読み取り・変更・保存を直列化する : 失敗後も次の更新を実行する */
+  /** JSON DB の読み取り・変更・保存を直列化する */
   private update<Result>(change: (database: Database) => Result): Promise<Result> {
     const operation = this.pendingUpdate.then(async () => {
       const database: Database = JSON.parse(await readFile(this.filePath, 'utf-8'));

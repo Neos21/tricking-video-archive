@@ -5,6 +5,15 @@
 @plugin "daisyui" {
   themes: light --default;  /* ライトテーマのみにする */
 }
+@plugin "daisyui/theme" {  /* ライトテーマを上書きする */
+  name: "light";
+  default: true;
+  color-scheme: light;
+  
+  /* 状態色を調整する */
+  --color-info   : oklch(0.5967 0.2212 258.03);  /* #0077ff */
+  --color-warning: oklch(0.7800 0.1975  76.85);  /* #f7a400 */
+}
 
 :root {
   --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", Meiryo, sans-serif, "Apple Color Emoji", "Noto Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
@@ -22,6 +31,10 @@ body {
   @apply h-full;
 }
 
+label {
+  @apply block;
+}
+
 /* daisyUI のモーダルの不具合修正 : iPhone Safari などモバイルブラウザでモーダルが画面上下にはみ出てしまう場合がある・操作バーを除いた表示領域内にモーダルを収めるよう調整する */
 .modal-box {
   @apply max-h-[calc(100svh-1rem)];
@@ -35,4 +48,86 @@ body {
   & tbody :is(th, td) {
     @apply align-top;
   }
+}
+
+/* アラートに枠線を付ける */
+.alert-soft {
+  --alert-border-color: color-mix(
+                          in oklab,
+                          var(--alert-color, var(--color-base-content)) 70%,
+                          var(--color-base-100)
+                        );
+}
+
+/* アラートが中央揃えになるのを左寄せにする */
+.alert-vertical {
+  @apply justify-normal justify-items-normal text-left;
+}
+
+/* ボタンの影を消す・ホバー時に動かないようにする */
+.btn {
+  @apply shadow-none;
+  
+  &:active {
+    @apply translate-none;
+  }
+}
+
+/* ボタンに枠線を付ける */
+.btn-soft:not(:disabled) {
+  --btn-border: color-mix(
+                  in oklab,
+                  var(--btn-color, var(--color-base-content)) 70%,
+                  var(--btn-soft-bg, var(--color-base-100))
+                );
+  
+  &:hover {
+    @apply text-white;  /* ホバー時のテキストは常に白色にする */
+    
+    --btn-bg: var(--btn-color);
+  }
+}
+
+/* 独自クラス */
+
+/* 一覧テーブル */
+.table-videos {
+  @apply border-collapse border-0 rounded-none;
+  
+  & :is(th, td) {
+    @apply px-1;
+    
+    border: var(--border) solid color-mix(in oklch, var(--color-base-content) 15%, #0000);
+  }
+  
+  & th {
+    @apply py-0.5 text-center text-gray-900 bg-gray-100;
+  }
+  
+  & td {
+    @apply py-1 leading-tight;
+  }
+}
+
+/* 複数行フォーム用 */
+.table-form {
+  & thead tr th,
+  & tbody tr td {
+    @apply border-0 px-1 py-0.5;
+  }
+  
+  & thead tr th:first-child,
+  & tbody tr td:first-child {
+    @apply pl-0;
+  }
+  
+  & thead tr th:last-child,
+  & tbody tr td:last-child {
+    @apply pr-0;
+  }
+}
+
+/* `label` 要素内のテキスト用・色味とサイズを統一するため */
+.label-text {
+  @apply text-gray-500 text-xs;
 }
