@@ -1,3 +1,641 @@
 {
-  "videos": []
+  "videos": [
+    {
+      "title": "TeamFS - Burning Star IV Just The Tricking",
+      "original_release_date": "2005 以降",
+      "notes": "・www.teamfs.com の記載あり\n・NY ロケ",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=O1mH3DhiTvY",
+          "published_date": "2007-06-30"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Coheed & Cambria - Willing Well III Apollo II Telling Truth",
+          "url": "https://www.youtube.com/watch?v=HC6ip9Gk0rU",
+          "release_date": "2005-09-20"
+        }
+      ],
+      "id": 1
+    },
+    {
+      "title": "TeamFS - Old Sampler (Bilang)",
+      "original_release_date": "2002 以降",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=yCJTtzsWx1k",
+          "published_date": "2007-05-15"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Senses Fail - Free Fall Without A Parachute",
+          "url": "https://www.youtube.com/watch?v=twYm0wp4KXg",
+          "release_date": "2002-08-13"
+        }
+      ],
+      "id": 2
+    },
+    {
+      "title": "TeamFS - Crazy Asian Unveiled",
+      "original_release_date": "2004 頃?",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=KvT9CpNst-g",
+          "published_date": "2007-02-10"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Mars Volta - Take The Veil Cerpin Taxt",
+          "release_date": "2003-06-24"
+        }
+      ],
+      "id": 3
+    },
+    {
+      "title": "TeamFS - Jaime Colon Latest Sampler",
+      "original_release_date": "?",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=oluFoButtr0",
+          "published_date": "2007-02-12"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Fall Of Troy - F.C.P.R.E.M.I.X.",
+          "release_date": "2005-08-16"
+        }
+      ],
+      "id": 4
+    },
+    {
+      "title": "TeamRyouko - Friday Night Maddness 1",
+      "original_release_date": "?",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=pRKLdb4Bpgc",
+          "published_date": "2006-07-15"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Drowning Pool - Man Without Fear"
+        }
+      ],
+      "id": 5
+    },
+    {
+      "title": "TeamRyouko - Friday Night Maddness 2",
+      "original_release_date": "?",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=TLBNSqT4x0A",
+          "published_date": "2006-07-15"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Blur - Song 2",
+          "url": "https://www.youtube.com/watch?v=SSbBvKaM6sk",
+          "release_date": "1997-04-07"
+        }
+      ],
+      "id": 6
+    },
+    {
+      "title": "TeamRyouko - Friday Night Maddness 3",
+      "original_release_date": "?",
+      "notes": "・TeamRyouko はカナダ・トロントのチーム",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=c59_Utx7Fos",
+          "published_date": "2006-07-15"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DcR8uUwgdCg",
+          "published_date": "2009-06-15"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Guano Apes - Open Your Eyes",
+          "url": "https://www.youtube.com/watch?v=KKyqW1qn68s",
+          "release_date": "1997-08-25"
+        }
+      ],
+      "id": 7
+    },
+    {
+      "title": "TeamRyouko - Friday Night Maddness 4",
+      "original_release_date": "?",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=n-y24jdylSg",
+          "published_date": "2006-07-16"
+        }
+      ],
+      "soundtracks": [],
+      "id": 8
+    },
+    {
+      "title": "KJER - Kjermatrickz Director's Cut",
+      "original_release_date": "2003",
+      "notes": "・Yogarine 氏が編集。オランダの Almere で撮影されているとのこと",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=gluw2ULM15E",
+          "published_date": "2007-05-30"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Rob Dougan - Chateau"
+        }
+      ],
+      "id": 9
+    },
+    {
+      "title": "KJER - Kjermatrickz Retricked",
+      "original_release_date": "2003",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=LPPnDg6KPd0",
+          "published_date": "2007-05-30"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "不明 (動画内で Mark Knight とだけ記載あり)",
+          "url": "",
+          "release_date": ""
+        }
+      ],
+      "id": 10
+    },
+    {
+      "title": "KJER - Kjermatrickz Trickolutionz Alpha",
+      "original_release_date": "2003～2004",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=hc8OY3wC9mo",
+          "published_date": "2007-05-31"
+        }
+      ],
+      "soundtracks": [],
+      "id": 11
+    },
+    {
+      "title": "KJER - Kjermatrickz Trickolutionz Beta (Final Version) 【動画現存せず】",
+      "original_release_date": "2004",
+      "notes": "・動画現存せず。Yogarine 氏によって YouTube ID dLb34DVzZz4 として再アップロードされていたようだが現在は削除されている\n・Yogarine 氏の Alpha 版での動画コメント、および Instagram で KJER 氏に問い合わせたところ、両名とも Beta (Final Version) の動画ファイルは手元にないとのこと\n・BGM は記憶だより。Prodigy は本編終了後のおまけビデオ素材自体の中で流れていた音源",
+      "links": [
+        {
+          "url": "https://tvaggregator.pl/youtube/video.php?id=dLb34DVzZz4",
+          "published_date": "2007-05-29"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Supreme Beings Of Leisure - Under The Gun",
+          "url": "https://www.youtube.com/watch?v=nFEpMoZr1_Q",
+          "release_date": "2000-02-22"
+        },
+        {
+          "title": "Prodigy - Smack My Bitch Up",
+          "url": "https://www.youtube.com/watch?v=gB5aXPgZ61s",
+          "release_date": "1997-07-13"
+        }
+      ],
+      "id": 12
+    },
+    {
+      "title": "KJER - Kollaborationz",
+      "original_release_date": "2003",
+      "notes": "・動画冒頭で 10/12/2003 と表記されるので2003年の10月 or 12月の収録\n・動画コメントより出演者情報\n　・Anthony Oosterlaag (http://www.xtrickz.nl/)\n　・Rifaz\n　・Nathan\n　・Ron Smoorenburg (http://www.imdb.com/name/nm0810653/)\n　・Tim (http://www.xtrickz.nl/)\n　・Guillermo KJER Bongers",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=vWtI63og5GE",
+          "published_date": "2007-05-30"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Overseer - Supermoves (Animatrix Album Ver.)",
+          "url": "https://www.youtube.com/watch?v=Zu1RcwHQZcM",
+          "release_date": "2003-06-03"
+        }
+      ],
+      "id": 13
+    },
+    {
+      "title": "KJER - Equalz",
+      "original_release_date": "2003",
+      "notes": "・KJER と Urville 氏出演。Haarlem の Central Station 付近で撮影",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=_bU8nYbNc1c",
+          "published_date": "2008-03-02"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "不明 (動画内で Namco とだけ記載あり)",
+          "url": "",
+          "release_date": ""
+        }
+      ],
+      "id": 14
+    },
+    {
+      "title": "KJER - Equalz II Mayhem",
+      "original_release_date": "2004",
+      "notes": "・KJER と Urville 氏出演\n・動画内に Yogarine.nl ドメインが記載されていた",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=M4tScMKSkOI",
+          "published_date": "2008-03-02"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "N.E.R.D - Lapdance",
+          "url": "https://www.youtube.com/watch?v=I_uDcCZDrxg",
+          "release_date": "2001-05-21"
+        }
+      ],
+      "id": 15
+    },
+    {
+      "title": "KJER - Slowmotion Martial Arts Tricking HD",
+      "original_release_date": "2008 以降",
+      "notes": "・300・600・1200FPS での動画撮影が可能な Casio Exilim Pro EX-F1 (2008-03 発売) というカメラを使用したとコメントしていた記憶",
+      "links": [
+        {
+          "url": "https://vimeo.com/7850743",
+          "published_date": "2009-11-27"
+        }
+      ],
+      "soundtracks": [],
+      "id": 16
+    },
+    {
+      "title": "Xin Sarith Wuku Azuma Phan Wuku - Urban Ninja",
+      "original_release_date": "2005",
+      "notes": "・スタントマン Xin Sarith Wuku 氏 https://www.imdb.com/name/nm2444835/\n・EMC (Evolved Monkey Combat) 所属 http://www.emcmonkeys.com\"",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=D2kJZOfq7zk",
+          "published_date": "2005-09-03"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Rise Against - Give It All",
+          "url": "https://www.youtube.com/watch?v=DhVb4Dkyn-k",
+          "release_date": "2004-10-12"
+        }
+      ],
+      "id": 17
+    },
+    {
+      "title": "Team Superfly - Joe Sampler 2",
+      "original_release_date": "2005",
+      "notes": "・2005年初頭に完成 www.teamsuperfly.com",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=u9P42lthI_I",
+          "published_date": "2006-03-20"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Clipse - Grindin'",
+          "url": "https://www.youtube.com/watch?v=TjWAWcx4xdE",
+          "release_date": "2002-05-14"
+        }
+      ],
+      "id": 18
+    },
+    {
+      "title": "Team Superfly - Sampler Trickz 1",
+      "original_release_date": "2004",
+      "notes": "・グループ最初の動画らしい。タイトルには「2001」と記載があるが2004年製作とコメントあり\n・動画コメントよりメンバ情報\n　・SuperSonik\n　・Twister\n　・Kamikaze\n　・Neo\n　・Misterix (Jirimun)\n　・Bean (Feijao)\n　・Karimbo\n　・Pouga\n　・Matrixa (Matricha)\n　・Alex (Cocada)\n・Team Superfly はフランス拠点っぽい。Team Chakal とのコラボも多かった模様",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=jGm2y7eVxWU",
+          "published_date": "2006-03-20"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Music Instructor - Super Fly",
+          "url": "https://www.youtube.com/watch?v=y87ZXETs05Y",
+          "release_date": "2000-05-07"
+        }
+      ],
+      "id": 19
+    },
+    {
+      "title": "Team Superfly - Sampler Trickz 2",
+      "original_release_date": "2004-04",
+      "notes": "・タイトルには「2002」と記載があるが2004年4月公開とコメントあり\n・動画内に www.superflyteam.be.tf ドメインが記載されていた",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=bFbnRglSVqg",
+          "published_date": "2006-03-20"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Flying Steps - We Gonna Rock It",
+          "url": "https://www.youtube.com/watch?v=fXv584LPEN0",
+          "release_date": "2000"
+        }
+      ],
+      "id": 20
+    },
+    {
+      "title": "Team Superfly - Sampler Trickz 3",
+      "original_release_date": "2004-05",
+      "notes": "・タイトルには「2003」と記載があるが製作時期は2004年4月・5月とコメントあり",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=eVZQIA16DFc",
+          "published_date": "2006-03-21"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Axel Foley - Beverly Hill's Cop (Remix)"
+        }
+      ],
+      "id": 21
+    },
+    {
+      "title": "Team Superfly - Sampler Trickz 4",
+      "original_release_date": "2004",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=2c2fm28DyO8",
+          "published_date": "2006-03-21"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Notch & Tony Kelly - Nuttin Nuh Go So",
+          "url": "https://www.youtube.com/watch?v=iu4o-8KsTWY"
+        }
+      ],
+      "id": 22
+    },
+    {
+      "title": "Team Superfly - Sampler Trickz 5",
+      "original_release_date": "2005",
+      "notes": "・動画コメントよりメンバ情報\n　・Ali\n　・Bean (Feijao)\n　・Champion\n　・Cocada\n　・Twister\n　・Djino (SuperSonik)\n　・Jirimun\n　・Fouad\n　・Bilal (Mamute)\n　・Neo\n　・Shuriken\n　・Sifu\n　・Aziz (Matricha)\n　・Joe\n　・Pouga (Pulga)\n　・Aykan\n　・Bilee\n　・Gokhan\n　・Momo\n　・Omer\n　・Tarik",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=4gIioh_ly6Y",
+          "published_date": "2006-03-21"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Music Instructor - Get Freaky",
+          "url": "https://www.youtube.com/watch?v=xQXMPM1R0LA",
+          "release_date": "1998"
+        }
+      ],
+      "id": 23
+    },
+    {
+      "title": "Team Superfly - Training 1",
+      "original_release_date": "2004-05",
+      "notes": "・動画内で 2004-05-12 撮影と記載あり",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=9ogldpThdTc",
+          "published_date": "2006-03-21"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Boney M - Ma Baker (Remix)"
+        }
+      ],
+      "id": 24
+    },
+    {
+      "title": "Team Superfly - Training 2",
+      "original_release_date": "2004-11",
+      "notes": "・動画内で 2004-11-11 撮影と記載あり\n・動画内に www.teamsuperfly.tk ドメインが記載されていた",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=ccZx6WdmU8c",
+          "published_date": "2006-03-21"
+        }
+      ],
+      "soundtracks": [],
+      "id": 25
+    },
+    {
+      "title": "Team Superfly - Cocada Sampler 1",
+      "original_release_date": "2004-03",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=8ESY7Olbc8Y",
+          "published_date": "2006-03-20"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Flying Steps - Breakin' It Down",
+          "url": "https://www.youtube.com/watch?v=secH0ngd9CU",
+          "release_date": "2001"
+        }
+      ],
+      "id": 26
+    },
+    {
+      "title": "Team Superfly - Final OSM2005 XKT Vs 3xKiller",
+      "original_release_date": "2005-10",
+      "notes": "・優勝：XKT (3xKiller)\n・Joe、Pouga、Matricha Vs. XKT (3xKiller)\n・第6回セーヌ・エ・マルヌ・オープン",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Itd6FbWDRI8",
+          "published_date": "2006-03-27"
+        }
+      ],
+      "soundtracks": [],
+      "id": 27
+    },
+    {
+      "title": "Team Superfly - Joe Pouga & Matricha Trailer",
+      "original_release_date": "2005",
+      "notes": "・動画内に teamsuperfly.com ドメインが記載されていた",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=HICLuVzWR74",
+          "published_date": "2006-06-16"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Hans Zimmer - Myotis",
+          "url": "https://www.youtube.com/watch?v=Yg5vn49pKBs"
+        }
+      ],
+      "id": 28
+    },
+    {
+      "title": "Team Superfly - Sampler Trickz 6",
+      "original_release_date": "2006 後半",
+      "notes": "・動画コメントよりメンバ情報\n　・Twister (Dady)\n　・Sonik (Djino)\n　・Champion\n　・Neo (David)\n　・Joe\n　・Pouga (Evangelos)\n　・Feijao (Rachid)\n　・Jirimun (Farid)\n　・Kamikaze (DoraC) (& Chakal)\n　・Matricha (Aziz)\n　・Sifu (Sami)\n　・Fouad\n　・Fazerone (Ali)\n　・Bilee (Bilal)\n　・Aykan\n・動画コメントに以下のドメイン記載あり\n　・www.teamsuperfly.com\n　・www.team-chakal.com",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=6k2ArjIeoPg",
+          "published_date": "2006-12-27"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Mylo Vs Miami Sound Machine - Doctor Pressure",
+          "url": "https://www.youtube.com/watch?v=mpikDeSk-mM"
+        }
+      ],
+      "id": 29
+    },
+    {
+      "title": "Grant Duong - TXT Gathering '06 Dong's Front Yard 1",
+      "original_release_date": "2006",
+      "notes": "・当時 G Dong と名乗っていた模様\n・Trickzters ロゴ、www.TeamFS.com ドメインが記載されていた",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=wvIWsuDjuio",
+          "published_date": "2006-07-13"
+        }
+      ],
+      "soundtracks": [],
+      "id": 30
+    },
+    {
+      "title": "Grant Duong - TXT Locals Gathering 11/11/06 Sampler 2",
+      "original_release_date": "2006-11-23",
+      "notes": "・ジョージア州アトランタ出身の Stephen Renney を含む TXTrickzters がヒューストンで開催した大規模な地元集会",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Oyt4WcDfhDQ",
+          "published_date": "2006-11-23"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Red Jumpsuit Apparatus - Face Down",
+          "release_date": "2006-07-04"
+        }
+      ],
+      "id": 31
+    },
+    {
+      "title": "SysTrickz Starfoot - Elverum X-Mas Gathering 2006",
+      "original_release_date": "2006",
+      "notes": "・投稿者は Starfoot123。プロフィールに systrickz.net のドメインが記載されていた\n・Team Vertigo とも関係があった模様",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Xr-H6bF_pbQ",
+          "published_date": "2007-01-04"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Sevendust - Redefine",
+          "url": "https://www.youtube.com/watch?v=7gPNUYj76eQ",
+          "release_date": "2001-11-13"
+        }
+      ],
+      "id": 32
+    },
+    {
+      "title": "Michael Guthrie - Triple Cork",
+      "original_release_date": "2009-11-06",
+      "notes": "・2009-11-06、Michael Guthrie (Flashpop69) が世界で2番目に Triple Cork を成功させたとされる映像",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=K1AB5bHe9Go",
+          "published_date": "2009-12-03"
+        }
+      ],
+      "soundtracks": [],
+      "id": 33
+    },
+    {
+      "title": "Sesshoumaru - Unleashed",
+      "original_release_date": "?",
+      "notes": "・Billy Bilang 投稿。動画冒頭に Trickzters Production のロゴあり",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=52s7RbrCCxM",
+          "published_date": "2007-02-10"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nH1rSBxnEE0",
+          "published_date": "2011-02-19"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Redman - Smash Sumthin'",
+          "url": "https://www.youtube.com/watch?v=qdYEZncgz1M",
+          "release_date": "2001-07-03"
+        }
+      ],
+      "id": 34
+    },
+    {
+      "title": "Teddy Agnvik - Sampler 2006",
+      "original_release_date": "2006",
+      "notes": "・Teddy (agnvik26) は2005年4月にトリッキングを開始",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=WeJFi8g2f7I",
+          "published_date": "2006-12-18"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Lostprophets - Wake Up Make A Move"
+        }
+      ],
+      "id": 35
+    },
+    {
+      "title": "Teddy Agnvik - Tribute",
+      "original_release_date": "2007",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=xP8h1USqBxg",
+          "published_date": "2007-10-24"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Story Of The Year - Until the Day I Die"
+        }
+      ],
+      "id": 36
+    }
+  ]
 }

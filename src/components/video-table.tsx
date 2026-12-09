@@ -44,9 +44,9 @@ export const VideoTable = ({ videos, onSaved }: Props): ReactElement => {
             <thead>
               <tr>
                 <th>公開時期</th>
-                <th>タイトル</th>
-                <th>URL</th>
-                <th>BGM</th>
+                <th>動画タイトル</th>
+                <th>動画 URL</th>
+                <th>BGM・リリース日</th>
                 <th>備考</th>
                 {VideoEditor != null && (<th>編集</th>)}
               </tr>

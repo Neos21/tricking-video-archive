@@ -1,5 +1,7 @@
 # Tricking Video Archive
 
+__[Enter The WebSite](https://neos21.github.io/tricking-video-archive/)__
+
 2000年代を中心とした Tricking・Parkour・Free-Running などの動画情報を収集・整理・公開するための動画アーカイブサイト。
 
 当時、個人サイトなどで公開されていた動画について、現在視聴可能な動画の URL、初版公開時期、使用楽曲などの情報を記録する。動画そのものが現存しない場合でも、当時の記憶や断片的な情報を記録できるようにする。
@@ -25,9 +27,9 @@
   "videos": [
     {
       "id": 1,
-      "title": "StreetTrickz - Kjermatrickz Director's Cut",
+      "title": "KJER - Kjermatrickz Director's Cut",
       "original_release_date": "2002 頃",
-      "notes": "StreetTrickz は KJER 氏のチーム",
+      "notes": "StreetTrickz.com は KJER 氏のチーム",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=XXXXXXXXXXX",
