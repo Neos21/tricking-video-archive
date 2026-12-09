@@ -51,6 +51,7 @@
       "soundtracks": [
         {
           "title": "Mars Volta - Take The Veil Cerpin Taxt",
+          "url": "https://www.youtube.com/watch?v=-_0VrxrmC8k",
           "release_date": "2003-06-24"
         }
       ],
@@ -69,6 +70,7 @@
       "soundtracks": [
         {
           "title": "Fall Of Troy - F.C.P.R.E.M.I.X.",
+          "url": "https://www.youtube.com/watch?v=2iijmj5nB6I",
           "release_date": "2005-08-16"
         }
       ],
@@ -86,7 +88,9 @@
       ],
       "soundtracks": [
         {
-          "title": "Drowning Pool - Man Without Fear"
+          "title": "Drowning Pool - Man Without Fear",
+          "url": "https://www.youtube.com/watch?v=CM274SZQtYw",
+          "release_date": "2003-02-04"
         }
       ],
       "id": 5
@@ -113,7 +117,7 @@
     {
       "title": "TeamRyouko - Friday Night Maddness 3",
       "original_release_date": "?",
-      "notes": "・TeamRyouko はカナダ・トロントのチーム",
+      "notes": "TeamRyouko はカナダ・トロントのチーム",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=c59_Utx7Fos",
@@ -149,7 +153,7 @@
     {
       "title": "KJER - Kjermatrickz Director's Cut",
       "original_release_date": "2003",
-      "notes": "・Yogarine 氏が編集。オランダの Almere で撮影されているとのこと",
+      "notes": "Yogarine 氏が編集。オランダの Almere で撮影されているとのこと",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=gluw2ULM15E",
@@ -158,7 +162,9 @@
       ],
       "soundtracks": [
         {
-          "title": "Rob Dougan - Chateau"
+          "title": "Rob Dougan - Chateau",
+          "url": "https://www.youtube.com/watch?v=KCNOe7s1lD0",
+          "release_date": "2003-04-29"
         }
       ],
       "id": 9
@@ -202,7 +208,7 @@
       "links": [
         {
           "url": "https://tvaggregator.pl/youtube/video.php?id=dLb34DVzZz4",
-          "published_date": "2007-05-29"
+          "published_date": "2007-05-29 (Archive Metadata)"
         }
       ],
       "soundtracks": [
@@ -241,7 +247,7 @@
     {
       "title": "KJER - Equalz",
       "original_release_date": "2003",
-      "notes": "・KJER と Urville 氏出演。Haarlem の Central Station 付近で撮影",
+      "notes": "KJER と Urville 氏出演。Haarlem の Central Station 付近で撮影",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=_bU8nYbNc1c",
@@ -279,7 +285,7 @@
     {
       "title": "KJER - Slowmotion Martial Arts Tricking HD",
       "original_release_date": "2008 以降",
-      "notes": "・300・600・1200FPS での動画撮影が可能な Casio Exilim Pro EX-F1 (2008-03 発売) というカメラを使用したとコメントしていた記憶",
+      "notes": "300・600・1200FPS での動画撮影が可能な Casio Exilim Pro EX-F1 (2008-03 発売) というカメラを使用したとコメントしていた記憶",
       "links": [
         {
           "url": "https://vimeo.com/7850743",
@@ -311,7 +317,7 @@
     {
       "title": "Team Superfly - Joe Sampler 2",
       "original_release_date": "2005",
-      "notes": "・2005年初頭に完成 www.teamsuperfly.com",
+      "notes": "2005年初頭に完成 www.teamsuperfly.com",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=u9P42lthI_I",
@@ -368,7 +374,7 @@
     {
       "title": "Team Superfly - Sampler Trickz 3",
       "original_release_date": "2004-05",
-      "notes": "・タイトルには「2003」と記載があるが製作時期は2004年4月・5月とコメントあり",
+      "notes": "タイトルには「2003」と記載があるが製作時期は2004年4月・5月とコメントあり",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=eVZQIA16DFc",
@@ -377,7 +383,9 @@
       ],
       "soundtracks": [
         {
-          "title": "Axel Foley - Beverly Hill's Cop (Remix)"
+          "title": "Harold Faltermeyer - Axel F (Remix)",
+          "url": "https://www.youtube.com/watch?v=Qx2gvHjNhQ0",
+          "release_date": "1984-12"
         }
       ],
       "id": 21
@@ -395,7 +403,8 @@
       "soundtracks": [
         {
           "title": "Notch & Tony Kelly - Nuttin Nuh Go So",
-          "url": "https://www.youtube.com/watch?v=iu4o-8KsTWY"
+          "url": "https://www.youtube.com/watch?v=iu4o-8KsTWY",
+          "release_date": "2001"
         }
       ],
       "id": 22
@@ -422,7 +431,7 @@
     {
       "title": "Team Superfly - Training 1",
       "original_release_date": "2004-05",
-      "notes": "・動画内で 2004-05-12 撮影と記載あり",
+      "notes": "動画内で 2004-05-12 撮影と記載あり",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=9ogldpThdTc",
@@ -431,7 +440,9 @@
       ],
       "soundtracks": [
         {
-          "title": "Boney M - Ma Baker (Remix)"
+          "title": "Boney M - Ma Baker (Remix)",
+          "url": "https://www.youtube.com/watch?v=9c5yPIQ3LQI",
+          "release_date": "1977-05-02"
         }
       ],
       "id": 24
@@ -484,7 +495,7 @@
     {
       "title": "Team Superfly - Joe Pouga & Matricha Trailer",
       "original_release_date": "2005",
-      "notes": "・動画内に teamsuperfly.com ドメインが記載されていた",
+      "notes": "動画内に teamsuperfly.com ドメインが記載されていた",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=HICLuVzWR74",
@@ -494,7 +505,8 @@
       "soundtracks": [
         {
           "title": "Hans Zimmer - Myotis",
-          "url": "https://www.youtube.com/watch?v=Yg5vn49pKBs"
+          "url": "https://www.youtube.com/watch?v=Yg5vn49pKBs",
+          "release_date": "2005-06-15"
         }
       ],
       "id": 28
@@ -512,7 +524,8 @@
       "soundtracks": [
         {
           "title": "Mylo Vs Miami Sound Machine - Doctor Pressure",
-          "url": "https://www.youtube.com/watch?v=mpikDeSk-mM"
+          "url": "https://www.youtube.com/watch?v=mpikDeSk-mM",
+          "release_date": "2005-09-05"
         }
       ],
       "id": 29
@@ -533,7 +546,7 @@
     {
       "title": "Grant Duong - TXT Locals Gathering 11/11/06 Sampler 2",
       "original_release_date": "2006-11-23",
-      "notes": "・ジョージア州アトランタ出身の Stephen Renney を含む TXTrickzters がヒューストンで開催した大規模な地元集会",
+      "notes": "ジョージア州アトランタ出身の Stephen Renney を含む TXTrickzters がヒューストンで開催した大規模な地元集会",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=Oyt4WcDfhDQ",
@@ -543,6 +556,7 @@
       "soundtracks": [
         {
           "title": "Red Jumpsuit Apparatus - Face Down",
+          "url": "https://www.youtube.com/watch?v=6Ux6SlOE9Qk",
           "release_date": "2006-07-04"
         }
       ],
@@ -570,20 +584,26 @@
     {
       "title": "Michael Guthrie - Triple Cork",
       "original_release_date": "2009-11-06",
-      "notes": "・2009-11-06、Michael Guthrie (Flashpop69) が世界で2番目に Triple Cork を成功させたとされる映像",
+      "notes": "2009-11-06、Michael Guthrie (Flashpop69) が世界で2番目に Triple Cork を成功させたとされる映像",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=K1AB5bHe9Go",
           "published_date": "2009-12-03"
         }
       ],
-      "soundtracks": [],
+      "soundtracks": [
+        {
+          "title": "なし",
+          "url": "",
+          "release_date": ""
+        }
+      ],
       "id": 33
     },
     {
       "title": "Sesshoumaru - Unleashed",
       "original_release_date": "?",
-      "notes": "・Billy Bilang 投稿。動画冒頭に Trickzters Production のロゴあり",
+      "notes": "Billy Bilang 投稿。動画冒頭に Trickzters Production のロゴあり",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=52s7RbrCCxM",
@@ -606,7 +626,7 @@
     {
       "title": "Teddy Agnvik - Sampler 2006",
       "original_release_date": "2006",
-      "notes": "・Teddy (agnvik26) は2005年4月にトリッキングを開始",
+      "notes": "Teddy (agnvik26) は2005年4月にトリッキングを開始",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=WeJFi8g2f7I",
@@ -615,7 +635,9 @@
       ],
       "soundtracks": [
         {
-          "title": "Lostprophets - Wake Up Make A Move"
+          "title": "Lostprophets - Wake Up Make A Move",
+          "url": "https://www.youtube.com/watch?v=-FtzaDxHgLk",
+          "release_date": "2004-05-03"
         }
       ],
       "id": 35
@@ -632,10 +654,292 @@
       ],
       "soundtracks": [
         {
-          "title": "Story Of The Year - Until the Day I Die"
+          "title": "Story Of The Year - Until The Day I Die",
+          "url": "https://www.youtube.com/watch?v=l9WKZpC9UbU",
+          "release_date": "2003-09-16"
         }
       ],
       "id": 36
+    },
+    {
+      "title": "Joe Eigo - Normal Day Team Ryouko",
+      "original_release_date": "2004～2005 頃",
+      "notes": "Joe Eigo・Sahil・Alex Sayhi・Tassilo Labuzinski 出演",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=DgXFK15NuyY",
+          "published_date": "2007-09-16"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Stereophonics - Maybe Tomorrow",
+          "url": "https://www.youtube.com/watch?v=2q9_ZEtuTR8",
+          "release_date": "2003-05-28"
+        }
+      ],
+      "id": 37
+    },
+    {
+      "title": "Anis Cheurfa - La Cienega Nights",
+      "original_release_date": "2010-07-19",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=AnL4Abie4Ps",
+          "published_date": "2010-07-19"
+        }
+      ],
+      "soundtracks": [],
+      "id": 38
+    },
+    {
+      "title": "Kyle Skelly - Tricking Tumbling Mini Sampler",
+      "original_release_date": "2008-09-09",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=mujEtwWpwkE",
+          "published_date": "2008-09-09"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Fall Of Troy - Macaulay McCulkin (Ghostship Ver.)",
+          "url": "https://www.youtube.com/watch?v=I9VZ9rQKmqU",
+          "release_date": "2004"
+        }
+      ],
+      "id": 39
+    },
+    {
+      "title": "Tye Hill - Highlight",
+      "original_release_date": "2005-05",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=1_Pqd5WW7t0",
+          "published_date": "2006-09-30"
+        }
+      ],
+      "soundtracks": [],
+      "id": 40
+    },
+    {
+      "title": "Tye Hill - The Search Cheer Athletics",
+      "original_release_date": "2008-04-03",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=bPz4qkUsTuw",
+          "published_date": "2008-04-03"
+        }
+      ],
+      "soundtracks": [],
+      "id": 41
+    },
+    {
+      "title": "Giulio Calisse - World's Best Tricks Volume 2",
+      "original_release_date": "2005",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=DQ08vVN3e7U",
+          "published_date": "2006-05-12"
+        }
+      ],
+      "soundtracks": [],
+      "id": 42
+    },
+    {
+      "title": "Team Ryouko - Street Adventure",
+      "original_release_date": "?",
+      "notes": "Toronto ロケ",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=lJnxv5Zqv_I",
+          "published_date": "2007-07-22"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "CKY - 96 Quite Bitter Beings",
+          "url": "https://www.youtube.com/watch?v=8dZ13EbrsKk",
+          "release_date": "1999-02-27"
+        }
+      ],
+      "id": 43
+    },
+    {
+      "title": "Giulio Calisse - World's Best Tricks Volume 1 ",
+      "original_release_date": "2005",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Wqesr01lR1I",
+          "published_date": "2006-02-08"
+        }
+      ],
+      "soundtracks": [],
+      "id": 44
+    },
+    {
+      "title": "Gymnasty - In The Snow",
+      "original_release_date": "?",
+      "notes": "www.gymnasty.net",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=VILZHYNFHc4",
+          "published_date": "2007-12-01"
+        }
+      ],
+      "soundtracks": [],
+      "id": 45
+    },
+    {
+      "title": "FSW - Freestyle Walking 3 Walking Is Not A Crime",
+      "original_release_date": "?",
+      "notes": "Author : Tony Matson の記載あり",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=5rg5P9QU4lg",
+          "published_date": "2007-12-16"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Reactions - Breaks",
+          "url": "",
+          "release_date": ""
+        }
+      ],
+      "id": 46
+    },
+    {
+      "title": "FSW - Freestyle Walking 1 A Video",
+      "original_release_date": "?",
+      "notes": "Author : Tony Matson の記載あり",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=1j3mCyVxH4I",
+          "published_date": "2007-12-16"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Minor Threat - Stepping Stone",
+          "url": "https://www.youtube.com/watch?v=fDE2LRQZKD4",
+          "release_date": "1984-03"
+        }
+      ],
+      "id": 47
+    },
+    {
+      "title": "FSW - 14",
+      "original_release_date": "2004 以降",
+      "notes": "Author : Wyatt MacDermott の記載あり",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=YKi3tO6Epd0",
+          "published_date": "2006-03-14"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Emery - Walls",
+          "url": "https://www.youtube.com/watch?v=qW9_cklGbOg",
+          "release_date": "2004-01-15"
+        }
+      ],
+      "id": 48
+    },
+    {
+      "title": "Gymnasty - PD Freerun And Stunts",
+      "original_release_date": "2005～2006 頃",
+      "notes": "PD (Paul Darnell) は Gymnasty に所属していた現スタントマン",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=B3Vn4LPvwgo",
+          "published_date": "2006-11-28"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Chemical Brothers - Galvanize",
+          "url": "https://www.youtube.com/watch?v=Xu3FTEmN-eg",
+          "release_date": "2005-01-24"
+        }
+      ],
+      "id": 49
+    },
+    {
+      "title": "Gymnasty - AC Action Reel",
+      "original_release_date": "2005",
+      "notes": "AC は Gymnasty.net と Tempest FreeRunning に所属していた",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=giFLf0_2pN4",
+          "published_date": "2007-12-31"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "DJ Shadow - Building Steam With A Grain Of Salt",
+          "url": "https://www.youtube.com/watch?v=HORLJvUMs08",
+          "release_date": "1996-09-16"
+        },
+        {
+          "title": "Gorillaz - Feel Good Inc",
+          "url": "https://www.youtube.com/watch?v=NxxjLD2pmlk",
+          "release_date": "2005-05-11"
+        }
+      ],
+      "id": 50
+    },
+    {
+      "title": "Tempest FreeRunning - I Like To Jam Jam",
+      "original_release_date": "2008-12-18",
+      "notes": "Air-Wipp 所属の Zyrken と、スウェーデンから来た Levi Meeuwenberg がゲスト出演。UCLA (カリフォルニア大学ロサンゼルス校) でのロケ",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=3yENlrV-e9I",
+          "published_date": "2008-12-18"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Naughty By Nature - Jamboree",
+          "url": "https://www.youtube.com/watch?v=2P4Ws0Isd7E",
+          "release_date": "1999-04-27"
+        }
+      ],
+      "id": 51
+    },
+    {
+      "title": "Jump London",
+      "original_release_date": "2003-09",
+      "notes": "イギリス Channel 4 製作のドキュメンタリー番組。Sebastien Foucan、Jerome Ben Aoues、Johann Vigroux 出演",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=l8fSXGP9wvQ",
+          "published_date": "2012-09-02"
+        }
+      ],
+      "soundtracks": [],
+      "id": 52
+    },
+    {
+      "title": "Jump Britain",
+      "original_release_date": "2005-01-06",
+      "notes": "2003年製作の Jump London に続くドキュメンタリー番組。3Run チームの映像も引用されている",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=2TJurAP9l-Q",
+          "published_date": "2019-12-05"
+        }
+      ],
+      "soundtracks": [],
+      "id": 53
     }
   ]
 }
