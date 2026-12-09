@@ -44,10 +44,10 @@ export const validateVideo = (value: unknown): VideoInput => {
     notes                : text(video.notes, '備考'),
     links: array(video.links, '動画 URL').map((item, index) => {
       const field = `動画 URL ${index + 1}`;
-      const videoLink = record(item, field);
+      const link = record(item, field);
       return {
-        url           : url(videoLink.url, `${field} の URL`, true)!,
-        published_date: text(videoLink.published_date, `${field} の公開日`, true)!
+        url           : url(link.url, `${field} の URL`, true)!,
+        published_date: text(link.published_date, `${field} の公開日`, true)!
       };
     }),
     soundtracks: array(video.soundtracks, 'BGM').map((item, index) => {

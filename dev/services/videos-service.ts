@@ -1,6 +1,5 @@
 import { readFile, rename, rm, writeFile } from 'node:fs/promises';
 
-import { isDatabase } from '../../src/helpers/is-database.ts';
 import { HttpError } from '../helpers/http-error.ts';
 
 import type { VideoInput } from '../../src/dev/types/video-input.ts';
@@ -56,8 +55,7 @@ export class VideosService {
   /** DB の読み取り・変更・保存を直列化する : 失敗後も次の更新を実行する */
   private update<Result>(change: (database: Database) => Result): Promise<Result> {
     const operation = this.pendingUpdate.then(async () => {
-      const database: unknown = JSON.parse(await readFile(this.filePath, 'utf-8'));
-      if(!isDatabase(database)) throw new Error('JSON DB のデータ形式が正しくありません');
+      const database: Database = JSON.parse(await readFile(this.filePath, 'utf-8'));
       
       const result = change(database);
       const temporaryPath = `${this.filePath}.tmp`;

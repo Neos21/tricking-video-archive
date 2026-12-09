@@ -1,9 +1,9 @@
 import { lazy, Suspense, useEffect, useState, type ReactElement } from 'react';
 
-import { VideoArchive } from './components/video-archive';
-import { isDatabase } from './helpers/is-database';
+import { VideoTable } from './components/video-table';
+import { sortVideos } from './helpers/sort-videos';
 
-import type { Video } from './types/database';
+import type { Database, Video } from './types/database';
 
 /** 開発時のみ登録 UI を読み込む : 公開ビルドには含めない */
 const CreateVideo = import.meta.env.DEV ? lazy(() => import('./dev/components/create-video').then(module => ({ default: module.CreateVideo }))) : null;
@@ -23,10 +23,8 @@ export const App = (): ReactElement => {
         const response = await fetch(`${import.meta.env.BASE_URL}db.json`);
         if(!response.ok) throw new Error(`HTTP ${response.status}`);
         
-        const database: unknown = await response.json();
-        if(!isDatabase(database)) throw new Error('JSON のデータ形式が正しくありません');
-        
-        if(isActive) setVideos(database.videos);
+        const database: Database = await response.json();
+        if(isActive) setVideos(sortVideos(database.videos));
       }
       catch(error) {
         if(isActive) setErrorMessage(error instanceof Error ? error.message : '不明なエラー');
@@ -42,7 +40,7 @@ export const App = (): ReactElement => {
   }, [attempt]);
   
   /** エラーを解除して動画データの再取得を要求する */
-  const reload = (): void => {
+  const onReload = (): void => {
     setIsLoading(true);
     setErrorMessage('');
     setAttempt(value => value + 1);
@@ -58,11 +56,11 @@ export const App = (): ReactElement => {
       <main>
         {CreateVideo != null && (
           <Suspense fallback={null}>
-            <CreateVideo onCreated={reload} />
+            <CreateVideo onCreated={onReload} />
           </Suspense>
         )}
         
-        <VideoArchive videos={videos} isLoading={isLoading} error={errorMessage} onRetry={reload} />
+        <VideoTable isLoading={isLoading} videos={videos} errorMessage={errorMessage} />
       </main>
       
       <footer><a className="link" href="https://neos21.net/">Neo's World</a></footer>
