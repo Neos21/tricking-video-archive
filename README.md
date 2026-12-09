@@ -48,6 +48,7 @@
       "id": 1,
       "title": "StreetTrickz - Kjermatrickz Director's Cut",
       "original_release_date": "2002 頃",
+      "notes": "StreetTrickz は KJER 氏のチーム",
       "links": [
         {
           "url": "https://www.youtube.com/watch?v=XXXXXXXXXXX",
@@ -64,8 +65,7 @@
           "url": "https://www.youtube.com/watch?v=ZZZZZZZZZZZ",
           "release_date": "1997-08-25"
         }
-      ],
-      "notes": "StreetTrickz は KJER 氏のチーム"
+      ]
     }
   ]
 }
@@ -94,6 +94,7 @@
 ## 開発メモ
 
 - 開発時のみ利用するコンポーネントは `import.meta.env.DEV` 条件内で動的に読み込み、API は Vite プラグインの `configureServer` で登録する
+    - `DEV` 環境変数は Vite によって定義されている
 - Fetch API の取得先は `import.meta.env.BASE_URL` を基準に組み立てる
 - 画面は単一 URL で動作し、History API によるルーティングやサーバ側のフォールバック設定を必要としない
 

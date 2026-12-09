@@ -1,12 +1,12 @@
-import js from '@eslint/js';
-import eslintReact from '@eslint-react/eslint-plugin';
+import javascriptConfig from '@eslint/js';
+import eslintReactPlugin from '@eslint-react/eslint-plugin';
 import neosEslintPlugin from '@neos21/neos-eslint-plugin';
 import { defineConfig } from 'eslint/config';
-import pluginImportX from 'eslint-plugin-import-x';
-import pluginReactHooks from 'eslint-plugin-react-hooks';
-import pluginTailwindcss from 'eslint-plugin-tailwindcss';
+import importXPlugin from 'eslint-plugin-import-x';
+import reactHooksPlugin from 'eslint-plugin-react-hooks';
+import tailwindcssPlugin from 'eslint-plugin-tailwindcss';
 import globals from 'globals';
-import tseslint from 'typescript-eslint';  // NOTE : 本プラグインが TypeScript v7 系に対応していないため TypeScript v7 系へのアップデートをしない
+import typescriptEslint from 'typescript-eslint';  // NOTE : 本プラグインが TypeScript v7 系に対応していないため TypeScript v7 系へのアップデートをしない
 
 import type { Linter } from 'eslint';
 
@@ -23,8 +23,8 @@ export default defineConfig([
   {
     files: ['**/*.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
     plugins: {
-      js: js,
-      'import-x': pluginImportX
+      js: javascriptConfig,
+      'import-x': importXPlugin
     },
     extends: ['js/recommended'],
     languageOptions: {
@@ -56,7 +56,7 @@ export default defineConfig([
     }
   },
   // TypeScript 向けルール
-  tseslint.configs.recommended,
+  typescriptEslint.configs.recommended,
   {
     rules: {
       '@typescript-eslint/explicit-function-return-type': ['error', { allowIIFEs: true }]
@@ -65,9 +65,9 @@ export default defineConfig([
   // プロジェクト固有ルール
   neosEslintPlugin.configs.recommended,
   // React 向けルール
-  eslintReact.configs.recommended,
+  eslintReactPlugin.configs.recommended,
   // React Hooks 向けルール
-  pluginReactHooks.configs.flat.recommended,
+  reactHooksPlugin.configs.flat.recommended,
   {
     rules: {
       'react-hooks/rules-of-hooks': 'error',
@@ -77,7 +77,7 @@ export default defineConfig([
     }
   },
   // Tailwind CSS 向けルール : プラグインの型定義と ESLint v10 の型の差異を吸収する
-  pluginTailwindcss.configs.recommended as unknown as Linter.Config,
+  tailwindcssPlugin.configs.recommended as unknown as Linter.Config,
   {
     settings: {
       tailwindcss: {

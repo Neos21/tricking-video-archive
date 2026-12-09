@@ -2,7 +2,7 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
-import devApi from './dev/api.ts';
+import { devApi } from './dev/api.ts';
 
 /** Vite 設定 */
 export default defineConfig({
@@ -28,6 +28,7 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
+    // 開発サーバ起動時のみ有効になる API サーバ
     devApi()
   ]
 });

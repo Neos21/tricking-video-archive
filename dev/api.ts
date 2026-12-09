@@ -1,37 +1,34 @@
+import { resolve } from 'node:path';
+
+import { HttpError } from './helpers/http-error.ts';
+import { sendJson } from './helpers/send-json.ts';
+import { videosRoute } from './routes/videos.ts';
+import { VideosService } from './services/videos-service.ts';
+
 import type { Plugin } from 'vite';
 
-// configureServer は開発サーバ専用。preview や公開資材には API を追加しない。
-export default function devApi(): Plugin {
-  return {
-    name: 'dev-example-api',
-    apply: 'serve',
-    configureServer(server): void {
-      server.middlewares.use(async (request, response, next) => {
-        if(request.url?.split('?')[0] !== '/api/example') {
-          next();
-          return;
-        }
-        
-        response.setHeader('Content-Type', 'application/json; charset=utf-8');
-        if(request.method !== 'POST') {
-          response.statusCode = 405;
-          response.setHeader('Allow', 'POST');
-          response.end(JSON.stringify({ error: 'POST メソッドを使用してください' }));
-          return;
-        }
-        
-        try {
-          request.setEncoding('utf8');
-          let body = '';
-          for await (const chunk of request) body += chunk;
-          const received: unknown = JSON.parse(body);
-          response.end(JSON.stringify({ message: '開発用 API と疎通できました', received }));
-        }
-        catch {
-          response.statusCode = 400;
-          response.end(JSON.stringify({ error: 'JSON リクエストを読み取れませんでした' }));
-        }
-      });
-    }
-  };
-}
+/** 開発サーバ専用の API サーバを Vite プラグインで生成する */
+export const devApi = (): Plugin => ({
+  name: 'dev-api',
+  apply: 'serve',
+  configureServer(viteDevServer): void {
+    const videosService = new VideosService(resolve(viteDevServer.config.publicDir, 'db.json'));
+    viteDevServer.middlewares.use(async (request, response, next) => {
+      const pathname = request.url?.split('?')[0] ?? '';
+      if(pathname !== '/api' && !pathname.startsWith('/api/')) {
+        next();
+        return;
+      }
+      
+      try {
+        await videosRoute(request, response, pathname, videosService);
+      }
+      catch(error) {
+        if(!(error instanceof HttpError)) viteDevServer.config.logger.error(String(error));
+        sendJson(response, error instanceof HttpError ? error.status : 500, {
+          error: error instanceof HttpError ? error.message : 'JSON DB の更新に失敗しました'
+        });
+      }
+    });
+  }
+});
