@@ -1,7 +1,7 @@
-import { safeUrl } from '../../src/helpers/safe-url.ts';
+import { isEmpty } from '../../src/helpers/is-empty.ts';
 import { HttpError } from './http-error.ts';
 
-import type { VideoInput } from '../../src/types/database.ts';
+import type { VideoInput } from '../../src/dev/types/video-input.ts';
 
 /** 動画の登録・更新データを検証し、保存対象の項目を返す */
 export const validateVideo = (value: unknown): VideoInput => {
@@ -13,17 +13,18 @@ export const validateVideo = (value: unknown): VideoInput => {
   };
   
   /** 文字列の型と必須項目の空文字を検証する */
-  const text = (input: unknown, field: string, required = false): string | undefined => {
-    if(input === undefined && !required) return undefined;
-    if(typeof input !== 'string' || (required && input.trim() === '')) throw new HttpError(400, `${field} は${required ? '空でない' : ''}文字列で指定してください`);
+  const text = (input: unknown, field: string, isRequired = false): string | undefined => {
+    if(input === undefined && !isRequired) return undefined;
+    if(typeof input !== 'string' || (isRequired && isEmpty(input))) throw new HttpError(400, `${field} は${isRequired ? '空でない' : ''}文字列で指定してください`);
     
     return input;
   };
   
-  /** 文字列が HTTP(S) URL であることを検証する */
-  const url = (input: unknown, field: string, required = false): string | undefined => {
-    const result = text(input, field, required);
-    if(result != null && result !== '' && safeUrl(result) == null) throw new HttpError(400, `${field} は HTTP(S) URL で指定してください`);
+  /** 空でない URL が HTTP(S) の接頭辞で始まることを検証する */
+  const url = (input: unknown, field: string, isRequired = false): string | undefined => {
+    const result = text(input, field, isRequired);
+    if(result == null || isEmpty(result)) return result;
+    if(!result.startsWith('https://') && !result.startsWith('http://')) throw new HttpError(400, `${field} は HTTP(S) URL で指定してください`);
     
     return result;
   };
@@ -38,14 +39,14 @@ export const validateVideo = (value: unknown): VideoInput => {
   
   const video = record(value, '動画');
   return {
-    title: text(video.title, 'タイトル', true)!,
+    title                : text(video.title, 'タイトル', true)!,
     original_release_date: text(video.original_release_date, '公開時期'),
-    notes: text(video.notes, '備考'),
+    notes                : text(video.notes, '備考'),
     links: array(video.links, '動画 URL').map((item, index) => {
       const field = `動画 URL ${index + 1}`;
       const videoLink = record(item, field);
       return {
-        url: url(videoLink.url, `${field} の URL`, true)!,
+        url           : url(videoLink.url, `${field} の URL`, true)!,
         published_date: text(videoLink.published_date, `${field} の公開日`, true)!
       };
     }),
@@ -53,8 +54,8 @@ export const validateVideo = (value: unknown): VideoInput => {
       const field = `BGM ${index + 1}`;
       const soundtrack = record(item, field);
       return {
-        title: text(soundtrack.title, `${field} のタイトル`, true)!,
-        url: url(soundtrack.url, `${field} の URL`),
+        title       : text(soundtrack.title, `${field} のタイトル`, true)!,
+        url         : url(soundtrack.url, `${field} の URL`),
         release_date: text(soundtrack.release_date, `${field} のリリース日`)
       };
     })

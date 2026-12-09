@@ -3,7 +3,8 @@ import { readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { isDatabase } from '../../src/helpers/is-database.ts';
 import { HttpError } from '../helpers/http-error.ts';
 
-import type { Database, Video, VideoInput } from '../../src/types/database.ts';
+import type { VideoInput } from '../../src/dev/types/video-input.ts';
+import type { Database, Video } from '../../src/types/database.ts';
 
 /** 同じ DB を操作するルートで、このクラスのインスタンスを共有する */
 export class VideosService {

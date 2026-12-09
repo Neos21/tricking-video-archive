@@ -1,30 +1,39 @@
-/** 動画の視聴先 URL とサービスへの公開日 */
-export type VideoLink = {
+/** 動画 URL 1件の情報 */
+export type Link = {
+  /** 動画 URL */
   url: string;
+  /** 対象の動画サービスへの投稿日 (未入力許可) */
   published_date?: string;
 };
 
-/** 使用楽曲のタイトル・URL・リリース日 */
+/** 動画内で使用されている BGM 1件の情報 */
 export type Soundtrack = {
+  /** タイトル (「アーティスト名 - 曲名」の形式) */
   title: string;
+  /** URL (試聴可能な URL・なければ未入力でも良い) */
   url?: string;
+  /** 楽曲のリリース日 (未入力許可) */
   release_date?: string;
 };
 
-/** アーカイブに保存する動画情報 */
+/** 動画1件の情報 */
 export type Video = {
+  /** ID */
   id: number;
+  /** 動画タイトル */
   title: string;
+  /** 動画の初公開時期 (未入力許可) */
   original_release_date?: string;
-  links?: Array<VideoLink>;
-  soundtracks?: Array<Soundtrack>;
+  /** 備考 (複数行可能・未入力許可) */
   notes?: string;
+  /** 動画 URL (0件～複数件) */
+  links?: Array<Link>;
+  /** BGM 情報 (0件～複数件) */
+  soundtracks?: Array<Soundtrack>;
 };
 
 /** JSON DB 全体の構造 */
 export type Database = {
+  /** 動画一覧 */
   videos: Array<Video>;
 };
-
-/** サーバが採番する ID を除く動画の入力データ */
-export type VideoInput = Omit<Video, 'id'>;

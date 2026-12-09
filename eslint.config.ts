@@ -87,7 +87,7 @@ export default defineConfig([
     rules: {
       'tailwindcss/classnames-order': 'warn',
       'tailwindcss/no-arbitrary-value': 'off',  // 幅などに数値を含めたクラス名を使いたいので切る
-      'tailwindcss/no-custom-classname': 'warn',
+      'tailwindcss/no-custom-classname': ['warn', { whitelist: ['modal-open'] }],  // daisyUI のクラスを許可する
       'tailwindcss/no-contradicting-classname': 'warn'
     }
   }
