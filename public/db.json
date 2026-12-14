@@ -103,6 +103,10 @@
         {
           "url": "https://www.youtube.com/watch?v=TLBNSqT4x0A",
           "published_date": "2006-07-15"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=JnZmsmOBA6M",
+          "published_date": "2007-03-03"
         }
       ],
       "soundtracks": [
@@ -145,6 +149,10 @@
         {
           "url": "https://www.youtube.com/watch?v=n-y24jdylSg",
           "published_date": "2006-07-16"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_p5Yjak1vCs",
+          "published_date": "2007-03-03"
         }
       ],
       "soundtracks": [],
@@ -285,14 +293,24 @@
     {
       "title": "KJER - Slowmotion Martial Arts Tricking HD",
       "original_release_date": "2008 以降",
-      "notes": "300・600・1200FPS での動画撮影が可能な Casio Exilim Pro EX-F1 (2008-03 発売) というカメラを使用したとコメントしていた記憶",
+      "notes": "・300・600・1200FPS での動画撮影が可能な Casio Exilim Pro EX-F1 (2008-03 発売) というカメラを使用したとコメントしていた記憶\n・当時は http://letitbit.net/download/d893b920cf/Kjer_Slowmotion___2008__.flv.html から動画ファイルがダウンロードできた模様",
       "links": [
         {
           "url": "https://vimeo.com/7850743",
           "published_date": "2009-11-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=asIFTLyASo0",
+          "published_date": "2009-05-22"
         }
       ],
-      "soundtracks": [],
+      "soundtracks": [
+        {
+          "title": "DJ Shadow - High Noon",
+          "url": "https://www.youtube.com/watch?v=-flSzjEzP64",
+          "release_date": "1997-08-29"
+        }
+      ],
       "id": 16
     },
     {
@@ -563,7 +581,7 @@
       "id": 31
     },
     {
-      "title": "SysTrickz Starfoot - Elverum X-Mas Gathering 2006",
+      "title": "Team SysTrickz Starfoot - Elverum X-Mas Gathering 2006",
       "original_release_date": "2006",
       "notes": "・投稿者は Starfoot123。プロフィールに systrickz.net のドメインが記載されていた\n・Team Vertigo とも関係があった模様",
       "links": [
@@ -669,6 +687,10 @@
         {
           "url": "https://www.youtube.com/watch?v=DgXFK15NuyY",
           "published_date": "2007-09-16"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9X2M5hY2_nM",
+          "published_date": "2023-03-24"
         }
       ],
       "soundtracks": [
@@ -746,13 +768,17 @@
         {
           "url": "https://www.youtube.com/watch?v=DQ08vVN3e7U",
           "published_date": "2006-05-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZCcAVRoiQ7M",
+          "published_date": "2024-07-14"
         }
       ],
       "soundtracks": [],
       "id": 42
     },
     {
-      "title": "Team Ryouko - Street Adventure",
+      "title": "TeamRyouko - Street Adventure",
       "original_release_date": "?",
       "notes": "Toronto ロケ",
       "links": [
@@ -778,6 +804,10 @@
         {
           "url": "https://www.youtube.com/watch?v=Wqesr01lR1I",
           "published_date": "2006-02-08"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yQCZoWYGDMc",
+          "published_date": "2024-07-14"
         }
       ],
       "soundtracks": [],
@@ -940,6 +970,516 @@
       ],
       "soundtracks": [],
       "id": 53
+    },
+    {
+      "title": "Joe Eigo - May 16 & June 27 2003",
+      "original_release_date": "2003-06",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=3In9JLMiltA",
+          "published_date": "2010-03-28"
+        }
+      ],
+      "soundtracks": [],
+      "id": 54
+    },
+    {
+      "title": "Joe Eigo - July 2004 Remixes",
+      "original_release_date": "2004-07",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=sKOffQHOEZA",
+          "published_date": "2006-08-06"
+        }
+      ],
+      "soundtracks": [],
+      "id": 55
+    },
+    {
+      "title": "Joe Eigo - Martial Arts Capoeira",
+      "original_release_date": "?",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=A2_lk_XkIH0",
+          "published_date": "2007-03-03"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "DJ Encore Ft. Engelina - I See Right Through To You",
+          "url": "https://www.youtube.com/watch?v=y57sYfAjrcA",
+          "release_date": "2001-01-01"
+        }
+      ],
+      "id": 56
+    },
+    {
+      "title": "Joe Eigo - Oct 12 2002",
+      "original_release_date": "2002-10-12",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=vh9i3vD-Sa4",
+          "published_date": "2006-08-07"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "BT- Godspeed",
+          "url": "https://www.youtube.com/watch?v=NaWRnlEUAnA",
+          "release_date": "1999-10-18"
+        }
+      ],
+      "id": 57
+    },
+    {
+      "title": "Joe Eigo - 01/11",
+      "original_release_date": "2001-11-21",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=b0VKxyoKq-U",
+          "published_date": "2006-08-06"
+        }
+      ],
+      "soundtracks": [],
+      "id": 58
+    },
+    {
+      "title": "David Belle - Street Climbing",
+      "original_release_date": "?",
+      "notes": "Green-Shines のロゴ表記あり",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=eY3Mla2uxuE",
+          "published_date": "2006-08-06"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Eminem - Lose Yourself",
+          "url": "https://www.youtube.com/watch?v=4wOLVrGHiIU",
+          "release_date": "2004-01-01"
+        }
+      ],
+      "id": 59
+    },
+    {
+      "title": "Multi Level Moves",
+      "original_release_date": "?",
+      "notes": "Joe Eigo 所属の「Multi Level Moves」との関係性は不明",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=besIEmEytNE",
+          "published_date": "2006-08-06"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Jim Jamison - I'm Always Here",
+          "url": "https://www.youtube.com/watch?v=iyHa6VfNPR4",
+          "release_date": "1994-10-11"
+        }
+      ],
+      "id": 60
+    },
+    {
+      "title": "Breakdance 1",
+      "original_release_date": "?",
+      "notes": "オレンジ色のシャツの男性によるロボットダンスが当時話題だった動画",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=S6EFu_VXJGI",
+          "published_date": "2026-02-03"
+        }
+      ],
+      "soundtracks": [],
+      "id": 61
+    },
+    {
+      "title": "No-FX - NOFX BSMAP 29 Feb 2004",
+      "original_release_date": "2004-02-29",
+      "notes": "・Dean Alexandrou・Terry Kvasnik (a.k.a. Flipping Monk) ら所属の No-FX Action Team の動画\n・NO-FX.com のドメイン記載あり",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=C86PC8Z6V-8",
+          "published_date": "2006-02-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=JJ-uEHiOgpI",
+          "published_date": "2007-11-11"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Wildchild - Renegade Master",
+          "url": "https://www.youtube.com/watch?v=xVb6ZuXrhXk",
+          "release_date": "1995-10-09"
+        }
+      ],
+      "id": 62
+    },
+    {
+      "title": "No-FX - Dean Alexandrou Power Juice",
+      "original_release_date": "2004",
+      "notes": "2004 Spring の記載あり",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=9Guhqi0I14A",
+          "published_date": "2006-07-09"
+        }
+      ],
+      "soundtracks": [],
+      "id": 63
+    },
+    {
+      "title": "Flipping Monk - Thru Europe",
+      "original_release_date": "?",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=O-DsVqr_KBY",
+          "published_date": "2011-03-04"
+        }
+      ],
+      "soundtracks": [],
+      "id": 64
+    },
+    {
+      "title": "KJER - Kung-Fu Live Extreme Moves",
+      "original_release_date": "2004 以降?",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=KoqtefqPS8Q",
+          "published_date": "2011-02-02"
+        }
+      ],
+      "soundtracks": [],
+      "id": 65
+    },
+    {
+      "title": "Team SysTrickz - Sampler",
+      "original_release_date": "2002～2003 頃",
+      "notes": "Bilang Sampler 167",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=lgcdlHyg4UE",
+          "published_date": "2008-12-06"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Trapt - Hollowman",
+          "url": "https://www.youtube.com/watch?v=IzLYOED31q4",
+          "release_date": "2002-11-05"
+        }
+      ],
+      "id": 66
+    },
+    {
+      "title": "Team SysTrickz - 2007 FMS Loopkicks Germany camp",
+      "original_release_date": "2007-07-18",
+      "notes": "systrickzproductions 投稿",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=C8fR17jtsXs",
+          "published_date": "2007-07-18"
+        }
+      ],
+      "soundtracks": [],
+      "id": 67
+    },
+    {
+      "title": "Santa Claus Parkour 2003",
+      "original_release_date": "2003-12",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=2Iqdm82a9fY",
+          "published_date": "2013-12-19"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Nat King Cole - Santa Claus Is Comin to Town",
+          "url": "https://www.youtube.com/watch?v=yG-Zt6s4nuk",
+          "release_date": "1956-12-24"
+        }
+      ],
+      "id": 68
+    },
+    {
+      "title": "Alex Sayhi - Winter 2006",
+      "original_release_date": "2006",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=YwqA4Kcq0kw",
+          "published_date": "2026-02-04"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Usual Suspects - Doorway",
+          "url": "https://www.youtube.com/watch?v=9sC2vv5eH78",
+          "release_date": "1999-09-27"
+        }
+      ],
+      "id": 69
+    },
+    {
+      "title": "Team E - Morgan Grass Tumble",
+      "original_release_date": "2006 以前?",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=ze-PCi6u50Q",
+          "published_date": "2026-02-04"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Daft Punk - Aerodynamic",
+          "url": "https://www.youtube.com/watch?v=L93-7vRfxNs",
+          "release_date": "2001-03-12"
+        }
+      ],
+      "id": 70
+    },
+    {
+      "title": "Hadyn Wiseman - End Of Summer Sampler 2006 Agk",
+      "original_release_date": "2006",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=30apWEemxJI",
+          "published_date": "2024-08-05"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Rise Against - Prayer Of The Refugee",
+          "url": "https://www.youtube.com/watch?v=9-SQGOYOjxs",
+          "release_date": "2006-07-04"
+        }
+      ],
+      "id": 71
+    },
+    {
+      "title": "Giulio Calisse - World's Best Tricks Volume 3",
+      "original_release_date": "2006 頃?",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=BJfFBCGBEds",
+          "published_date": "2024-07-14"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Daiki Kasho - What To Believe",
+          "url": "https://www.youtube.com/watch?v=a-omD879axE",
+          "release_date": "2004-12-22"
+        }
+      ],
+      "id": 72
+    },
+    {
+      "title": "3Run",
+      "original_release_date": "2005-12",
+      "notes": "・約39分に渡る旅行・中国武術の大会 World Wushu 2005 (12-09～12-14 ハノイ開催) への参加を撮影した動画\n・動画冒頭で 2005-12-03 からマレーシア・ベトナムへの旅行とナレーションしている\n・Chase Armitage 本人による撮影・編集\n・www.chasearmitage.com・www.3run.co.uk・www.3runmedia.com の記載あり",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=qPMkEHqLMdY",
+          "published_date": "2024-06-17"
+        }
+      ],
+      "soundtracks": [],
+      "id": 73
+    },
+    {
+      "title": "KJER - In Hyperscape",
+      "original_release_date": "2010",
+      "notes": "2010年・オランダ製作の8分間のショートフィルム「Hyperscape」からの抜粋 https://www.imdb.com/title/tt1796509/",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=lfMOX67KDSI",
+          "published_date": "2010-12-30"
+        }
+      ],
+      "soundtracks": [],
+      "id": 74
+    },
+    {
+      "title": "John McLay - Sunset Smile",
+      "original_release_date": "2008～2009 頃?",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=4mmHOfcnBlo",
+          "published_date": "2009-11-02"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Owl City - West Coast Friendship",
+          "url": "https://www.youtube.com/watch?v=UTi7fuaQyxI",
+          "release_date": "2008-03-17"
+        }
+      ],
+      "id": 75
+    },
+    {
+      "title": "Joe Eigo - Dec 17 2003",
+      "original_release_date": "2003-12-17",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=izoESZtyIrk",
+          "published_date": "2007-02-08"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Ayla - Angelfalls (Elemental Force)",
+          "url": "https://www.youtube.com/watch?v=_gpC4cbLpxI",
+          "release_date": "1999-11-12"
+        }
+      ],
+      "id": 76
+    },
+    {
+      "title": "KJER - We Miss You Kjer",
+      "original_release_date": "2005～2006 頃",
+      "notes": "KJER 氏が左脚を怪我し Tricking を一時中断していた頃に作成された動画と思われる",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=HILvIDdmfHg",
+          "published_date": "2006-08-02"
+        }
+      ],
+      "soundtracks": [],
+      "id": 77
+    },
+    {
+      "title": "World's First Triples (Cork, B-Twist, Wrap, Tak)",
+      "original_release_date": "2020-07-04",
+      "notes": "・3回捻り系の技を世界で初めて成功させたとされる動画のまとめ\n・1st Triple Cork - Scott Skelton (2009-05-25)\n・1st Triple B-Twist - John Vanek (2013-07-14)\n・1st Wrap Triple Full - Michael Guthrie (2011-12-01)\n・1st Tak Triple Full - Michael Guthrie (2014-11)",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=_YZ4-c1tKyk",
+          "published_date": "2020-07-04"
+        }
+      ],
+      "soundtracks": [],
+      "id": 78
+    },
+    {
+      "title": "All 5 Quad Corks",
+      "original_release_date": "2020-10-27",
+      "notes": "Michael Guthrie (2016-11-01)、Alexander Andersen (2018-06-29) などが成功させた4回捻り Gainer Cork の動画集",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=KX3FiDC4S6c",
+          "published_date": "2020-10-27"
+        }
+      ],
+      "soundtracks": [],
+      "id": 79
+    },
+    {
+      "title": "Farid Zitoun - The King Of Concrete Tumbling",
+      "original_release_date": "",
+      "notes": "後にまとめられた動画だが、撮影時期は2010年代と思われる",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=dJALK0zJkm4",
+          "published_date": "2023-05-03"
+        }
+      ],
+      "soundtracks": [],
+      "id": 80
+    },
+    {
+      "title": "Dean Alexandrou - 2",
+      "original_release_date": "2005 以降",
+      "notes": "・www.stuntpower.com の記載あり\n・2005年に参加した映画や CM 作品等の映像を中心にまとめたサンプラー",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=tlnCqMRS2jo",
+          "published_date": "2012-05-27"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Prodigy - Smack My Bitch Up (Sub Focus Remix)",
+          "url": "https://www.youtube.com/watch?v=6phcP_r7iic",
+          "release_date": "2005-10-03"
+        }
+      ],
+      "id": 81
+    },
+    {
+      "title": "Dean Alexandrou - Showreel",
+      "original_release_date": "2002-11-14",
+      "notes": "当時 Bilang にも投稿されていた記憶",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=NDi6RcDSiYg",
+          "published_date": "2012-05-27"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Bros - When Will I Be Famous?",
+          "url": "https://www.youtube.com/watch?v=NvQTTA9raJU",
+          "release_date": "1987-11-09"
+        }
+      ],
+      "id": 82
+    },
+    {
+      "title": "Skelton And Bubba",
+      "original_release_date": "2010 前後?",
+      "notes": "・Scotty Skelton (Mr Double ABCDEF) と Brendyn Crispell (Bubba) を中心としたトリッキングイベントの模様\n・正確な時期・場所等不明だが2010年前後と思われる",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=k5byXuJaL_o",
+          "published_date": "2012-06-06"
+        }
+      ],
+      "soundtracks": [],
+      "id": 83
+    },
+    {
+      "title": "Bubba - Brendyn Crispell a.k.a. Bubba Sampler 2",
+      "original_release_date": "2007～2009 頃?",
+      "notes": "・Bilang 投稿のサンプラー\n・Bilang ロゴが新しく、Loopkicks のロゴも挿入されているため、2007～2009年頃に作成された動画と思われる",
+      "links": [
+        {
+          "url": "https://vimeo.com/8430348",
+          "published_date": "2009-12-29"
+        }
+      ],
+      "soundtracks": [],
+      "id": 84
+    },
+    {
+      "title": "Nan-Mem Vs DisasTrickz",
+      "original_release_date": "2008-12",
+      "notes": "・Elverum Xmas Gathering 08 にて撮影\n・ノルウェーの Team Nan・Team Mem (画面左側) とスウェーデンの Team DisasTrickz (画面右側) によるバトル\n・Nan の Mogwai、Mem の Eirik、DisasStrickz からは BaZ と Safari が出演",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=AFjH74OuKvE",
+          "published_date": "2008-12-04"
+        }
+      ],
+      "soundtracks": [],
+      "id": 85
     }
   ]
 }

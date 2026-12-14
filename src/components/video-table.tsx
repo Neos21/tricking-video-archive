@@ -51,6 +51,16 @@ export const VideoTable = ({ videos, onSaved }: Props): ReactElement => {
                 {VideoEditor != null && (<th>編集</th>)}
               </tr>
             </thead>
+            <tfoot>
+              <tr>
+                <th>公開時期</th>
+                <th>動画タイトル</th>
+                <th>動画 URL</th>
+                <th>BGM・リリース日</th>
+                <th>備考</th>
+                {VideoEditor != null && (<th>編集</th>)}
+              </tr>
+            </tfoot>
             <tbody>
               {videos.map(video => (
                 <tr key={video.id}>
