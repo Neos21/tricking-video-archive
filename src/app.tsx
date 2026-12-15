@@ -1,5 +1,6 @@
 import { useEffect, useState, type ReactElement } from 'react';
 
+import { Information } from './components/information';
 import { VideoTable } from './components/video-table';
 import { isEmpty } from './helpers/is-empty';
 import { sortVideos } from './helpers/sort-videos';
@@ -65,6 +66,7 @@ export const App = (): ReactElement => {
         ) : (
           <VideoTable videos={videos} onSaved={onReload} />
         )}
+        <Information />
       </main>
       
       <footer className="my-8 border-t border-slate-300 pt-6 text-sm">

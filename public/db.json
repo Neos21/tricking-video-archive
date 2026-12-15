@@ -1393,7 +1393,7 @@
     },
     {
       "title": "Farid Zitoun - The King Of Concrete Tumbling",
-      "original_release_date": "",
+      "original_release_date": "?",
       "notes": "後にまとめられた動画だが、撮影時期は2010年代と思われる",
       "links": [
         {
@@ -1405,10 +1405,14 @@
       "id": 80
     },
     {
-      "title": "Dean Alexandrou - 2",
+      "title": "Dean Alexandrou - Action Showreel",
       "original_release_date": "2005 以降",
-      "notes": "・www.stuntpower.com の記載あり\n・2005年に参加した映画や CM 作品等の映像を中心にまとめたサンプラー",
+      "notes": "・www.stuntpower.com の記載あり・stuntpowerDOTcom による YouTube 再アップもアリ (2009-02-14)\n・2005年に参加した映画や CM 作品等の映像を中心にまとめたサンプラー",
       "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=z80elygTWNk",
+          "published_date": "2009-02-14"
+        },
         {
           "url": "https://www.youtube.com/watch?v=tlnCqMRS2jo",
           "published_date": "2012-05-27"
@@ -1480,6 +1484,399 @@
       ],
       "soundtracks": [],
       "id": 85
+    },
+    {
+      "title": "KJER - Sampler",
+      "original_release_date": "2004～2005",
+      "notes": "Bilang Sampler として Trickolutionz Final Version の後にリリースされた記憶",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=9WoJ1GFbLOk",
+          "published_date": "2006-04-10"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Move - Dogfight",
+          "url": "https://www.youtube.com/watch?v=GKURxNMi2xA",
+          "release_date": "2004-05-26"
+        }
+      ],
+      "id": 86
+    },
+    {
+      "title": "James Isaac - 3Run Family Jam 2009",
+      "original_release_date": "2009-08-11",
+      "notes": "2009-08-08 にロンドンで開催された 3Run Family Jam の模様",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=bPqM1mBdLX4",
+          "published_date": "2009-08-11"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Dub Diablo - Disco-Headache",
+          "url": "https://www.youtube.com/watch?v=lJmovJYUnNM",
+          "release_date": "2000"
+        }
+      ],
+      "id": 87
+    },
+    {
+      "title": "3Run - Family 2007",
+      "original_release_date": "2007-03",
+      "notes": "・3Run チームメンバーの他、Daniel Ilabaca、Ryan Doyle などが参加 (カメラマンとして Chris Ilabaca の姿も確認できる)\n・元の動画ファイルは http://3run.nwps.ws/3run-family-07.wmv でダウンロードできた模様",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=jNtIdDBrEP0",
+          "published_date": "2007-03-21"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DNiwVWj0CaM",
+          "published_date": "2007-03-22"
+        },
+        {
+          "url": "https://www.dailymotion.com/video/x1le6o",
+          "published_date": "2007-04-01"
+        },
+        {
+          "url": "https://www.nicovideo.jp/watch/sm2265237",
+          "published_date": "2008-02-08"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "P-Money Ft. Scribe - Sunshine",
+          "url": "",
+          "release_date": ""
+        },
+        {
+          "title": "Gang Starr - Moment Of Truth",
+          "url": "",
+          "release_date": ""
+        },
+        {
+          "title": "DJ Shadow - Six Days (Bad Company Mix)",
+          "url": "",
+          "release_date": ""
+        },
+        {
+          "title": "Nu Tone - Breathless",
+          "url": "",
+          "release_date": ""
+        },
+        {
+          "title": "DJ Sardi - Sonic Dreamscape",
+          "url": "",
+          "release_date": ""
+        }
+      ],
+      "id": 88
+    },
+    {
+      "title": "3Run - Chase Armitage 2006 Vision",
+      "original_release_date": "2007-01-13",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=6NlGNE_iiU0",
+          "published_date": "2007-01-13"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=l3N9XER-rPc",
+          "published_date": "2007-01-13"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=SrZur8iIrsw",
+          "published_date": "2009-04-23"
+        },
+        {
+          "url": "https://www.nicovideo.jp/watch/sm6361589",
+          "published_date": "2009-03-07"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Paul Oakenfold - Dread Rock",
+          "url": "https://www.youtube.com/watch?v=xih1mdK6I4k",
+          "release_date": "2003-05-06"
+        }
+      ],
+      "id": 89
+    },
+    {
+      "title": "3Run - Bails",
+      "original_release_date": "2005 頃",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=H3vxiOWzLWw",
+          "published_date": "2006-07-21"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Queen - Another One Bites the Dust",
+          "url": "https://www.youtube.com/watch?v=rY0WxgSXdEE",
+          "release_date": "1980-08-22"
+        }
+      ],
+      "id": 90
+    },
+    {
+      "title": "3Run - Free Your Mind",
+      "original_release_date": "2004-12",
+      "notes": "・Team Evolution から名称を改め 3Run.co.uk ドメインが初登場した動画\n・当時は http://3run.nwps.ws/free_your_mind.wmv で元動画ファイルがダウンロードできた模様",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=7Lcuizln72Y",
+          "published_date": "2006-07-21"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cw5L1Su25R0",
+          "published_date": "2006-07-28"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Rob Dougan - Clubbed To Death",
+          "url": "https://www.youtube.com/watch?v=WxY7O4eFHRk",
+          "release_date": "1995-02"
+        }
+      ],
+      "id": 91
+    },
+    {
+      "title": "James Isaac - Free Running Trip To Basingstoke",
+      "original_release_date": "2007-05-09",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=5o9mlRKz9qg",
+          "published_date": "2007-05-09"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Souls Of Mischief - 93 'Til Infinity",
+          "url": "https://www.youtube.com/watch?v=fXJc2NYwHjw",
+          "release_date": "1993-09-28"
+        }
+      ],
+      "id": 92
+    },
+    {
+      "title": "3Run - A Brothers Journey",
+      "original_release_date": "2005 頃",
+      "notes": "・冒頭が「3Run.co.uk」のロゴ表示な初期バージョンと、「3Run Media」のロゴ表示に切り替わった後期バージョンの動画が存在する\n・BGM は原曲をわずかにスピードアップしてピッチが高くなっている",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=M6dHGqMbdq0",
+          "published_date": "2007-04-21"
+        },
+        {
+          "url": "https://www.nicovideo.jp/watch/sm3527628",
+          "published_date": "2008-06-02"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Rob Dougan - Clubbed To Death II",
+          "url": "https://www.youtube.com/watch?v=zpb5LK1Lmm8",
+          "release_date": "2002-07-01"
+        }
+      ],
+      "id": 93
+    },
+    {
+      "title": "Joe Eigo - Ninja Man",
+      "original_release_date": "2002 頃",
+      "notes": "動画内に 2002-09-20 のタイムスタンプが映っているので公開はそれ以降か",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=z34JYwNGFtw",
+          "published_date": "2005-08-07"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "System F - Out Of The Blue",
+          "url": "https://www.youtube.com/watch?v=Qgx_V0So0qk",
+          "release_date": "1999-03-09"
+        }
+      ],
+      "id": 94
+    },
+    {
+      "title": "3Run - Evolution",
+      "original_release_date": "2004 頃",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=M7hkmO6RBeU",
+          "published_date": "2006-07-28"
+        },
+        {
+          "url": "https://www.nicovideo.jp/watch/sm16107",
+          "published_date": "2007-03-09"
+        }
+      ],
+      "soundtracks": [],
+      "id": 95
+    },
+    {
+      "title": "David Belle - Speed Air Man",
+      "original_release_date": "1997～1998 頃?",
+      "notes": "・1997～1998年頃にこの動画を見たという証言あり https://www.novacitycentre.com/post/parkour-archive-must-watch-videos\n・映画「YAMAKASI ヤマカシ」公開が 2001-04-04 のため、元映像が2000年以前に撮影・公開されていた可能性は高いと思われる",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=kWJHSyjVMY8",
+          "published_date": "2008-05-02"
+        }
+      ],
+      "soundtracks": [],
+      "id": 96
+    },
+    {
+      "title": "New Years Eve Eve",
+      "original_release_date": "2008-01-02",
+      "notes": "・2007-12-30 Chris Ilabaca による撮影\n・Daniel Ilabaca 出演\n・2008-01-02 YouTube へのアップロードと同時に、元の動画ファイルが「New Years EE.divx」として配布されていた模様 https://web.archive.org/web/20080406044907/http://www.esnips.com/doc/019f21d6-1fe7-47cc-8edd-f1e2273a2a21/New-Years-EE (2008-04-06 キャプチャ・投稿日は 2008-02-12 前後)",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=SpA61Cty6fI",
+          "published_date": "2008-01-02"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Bonobo - Days To Come",
+          "url": "https://www.youtube.com/watch?v=Up2i2Z4m-Kg",
+          "release_date": "2006-10-02"
+        }
+      ],
+      "id": 97
+    },
+    {
+      "title": "Team NAN - First Sampler",
+      "original_release_date": "?",
+      "notes": "・Team NAN (New Age Ninjas) の最初のサンプラー\n・www.NewAgeNinjas.tk の記載あり",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=ESNX2m6BKC4",
+          "published_date": "2007-08-10"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Run DMC - It's Tricky",
+          "url": "https://www.youtube.com/watch?v=l-O5IHVhWj0",
+          "release_date": "1986-05-15"
+        }
+      ],
+      "id": 98
+    },
+    {
+      "title": "Team NAN - Mogwai 2005",
+      "original_release_date": "2005",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=CWvwEDuO27o",
+          "published_date": "2006-04-16"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Alter Bridge - Metalingus",
+          "url": "https://www.youtube.com/watch?v=s2NgG0M-Hdk",
+          "release_date": "2004-08-10"
+        }
+      ],
+      "id": 99
+    },
+    {
+      "title": "Team NAN - Like Water Bergen Gathering 2005",
+      "original_release_date": "2005",
+      "notes": "Team NAN (http://www.newageninjas.com/) と SysTrickz (http://www.systrickz.com/) が出演",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=xDh0xA6gQxU",
+          "published_date": "2006-04-15"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Agonizer - Say Love",
+          "url": "https://www.youtube.com/watch?v=7sf30BMgm0w",
+          "release_date": "2004-03"
+        }
+      ],
+      "id": 100
+    },
+    {
+      "title": "DisasTrickz - Horwing First Sampler March 2008",
+      "original_release_date": "2008-03-28",
+      "notes": "・Teddy Agnvik の YouTube チャンネルに投稿されている\n・オーストラリアのジムでの撮影・同ジムを利用していた Scotty Skelton (Mr Double ABCDEF) や John McLay が映り込んでいる",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=3iKrXjDmk6E",
+          "published_date": "2008-03-28"
+        }
+      ],
+      "soundtracks": [],
+      "id": 101
+    },
+    {
+      "title": "Team NAN - Mogwai Sampler 2006",
+      "original_release_date": "2006～2007",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=8hfz26MFMpQ",
+          "published_date": "2007-02-13"
+        }
+      ],
+      "soundtracks": [],
+      "id": 102
+    },
+    {
+      "title": "Anis Cheurfa - Fall 2006",
+      "original_release_date": "2006",
+      "notes": "",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=wLSovIK3Ttk",
+          "published_date": "2007-01-22"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Game - It's Okay One Blood",
+          "url": "https://www.youtube.com/watch?v=F4C4o2TWXew",
+          "release_date": "2006-07-24"
+        }
+      ],
+      "id": 103
+    },
+    {
+      "title": "Team E - Morgan Sampler 2007",
+      "original_release_date": "2007",
+      "notes": "Morgan Flook",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Bnmbl1nxxoE",
+          "published_date": "2007-02-15"
+        }
+      ],
+      "soundtracks": [
+        {
+          "title": "Saosin - Sleepers",
+          "url": "https://www.youtube.com/watch?v=Q3HWkHFrwgs",
+          "release_date": "2006-09-26"
+        }
+      ],
+      "id": 104
     }
   ]
 }
